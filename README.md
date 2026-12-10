@@ -2,16 +2,18 @@
 
 <img src="assets/pts-logo.svg" alt="PTS: Pivotal Token Search" width="560">
 
-**A causal-event search framework for model reasoning.**
+<h1>Pivotal Token Search (PTS)</h1>
 
-Find the reasoning events that change whether a model solves a task, at three scales at once.
+PTS is a Python toolkit for finding where a language model's reasoning changes its chance of solving a task. It analyzes internal activations, generated tokens, and reasoning sentences.
+
+[Explore a published result in the visualizer](https://huggingface.co/spaces/codelion/pts-visualizer) or [run Pivotal Token Search on a model](#quick-start).
 
 <a href="https://github.com/codelion/pts/stargazers"><img src="https://img.shields.io/github/stars/codelion/pts?style=social" alt="GitHub stars"></a>
 <a href="https://github.com/codelion/pts/blob/main/LICENSE"><img src="https://img.shields.io/github/license/codelion/pts?color=A78BFA" alt="License"></a>
 <img src="https://img.shields.io/badge/python-3.9%2B-38BDF8" alt="Python 3.9+">
 <a href="https://huggingface.co/spaces/codelion/pts-visualizer"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20visualizer-live-FBBF24" alt="HF Space"></a>
 
-[Quick start](#quick-start) · [The three scales](#the-three-scales) · [Results](#results) · [Related work](#related-work) · [Visualizer](https://huggingface.co/spaces/codelion/pts-visualizer)
+[Install](#install) · [The three scales](#the-three-scales) · [Results](#results) · [Related work](#related-work)
 
 </div>
 
